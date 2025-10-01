@@ -12,9 +12,9 @@
 
     <properties>
         <scala.libversion>2.11</scala.libversion>
-        <scala.version>2.11.8</scala.version>
-        <spark.version>2.0.0</spark.version>
-        <hadoop.version>2.6.0</hadoop.version>
+        <scala.version>2.11.12</scala.version>
+        <spark.version>2.4.8.7.2.17.0-334</spark.version>
+        <hadoop.version>3.4.0</hadoop.version>
         <java.version>1.8</java.version>
         <encoding>UTF-8</encoding>
     </properties>
@@ -192,7 +192,7 @@
         <dependency>
             <groupId>commons-collections</groupId>
             <artifactId>commons-collections</artifactId>
-            <version>3.1</version>
+            <version>3.2.2</version>
             <exclusions>
                 <exclusion>
                     <groupId>log4j</groupId>
@@ -257,7 +257,7 @@
         <dependency>
             <groupId>com.h2database</groupId>
             <artifactId>h2</artifactId>
-            <version>1.4.189</version>
+            <version>2.2.220</version>
             <scope>compile</scope>
             <exclusions>
                 <exclusion>
@@ -305,7 +305,7 @@
         <dependency>
             <groupId>junit</groupId>
             <artifactId>junit</artifactId>
-            <version>4.8.1</version>
+            <version>4.13.1</version>
             <scope>test</scope>
         </dependency>
     </dependencies>
